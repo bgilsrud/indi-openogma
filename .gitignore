@@ -4,7 +4,6 @@
 /CMakeCache.txt
 /cmake_install.cmake
 /Makefile
-/*.cmake
 
 # Generated from templates (built into build/, but ignore globally too)
 config.h
